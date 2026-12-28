@@ -1,0 +1,76 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Resume Analyzer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <div class="logo">Resume<span>AI</span></div>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#features">Features</a>
+        <a href="#analyzer">Analyzer</a>
+    </nav>
+</header>
+
+<section class="hero" id="home">
+    <div class="hero-content">
+        <h1>Build Your Career With <span>AI Intelligence</span></h1>
+        <p>Analyze your resume, discover your strengths
+        and find the right job opportunities.</p>
+        <a href="#analyzer" class="btn">Analyze Resume</a>
+    </div>
+</section>
+
+<section class="features" id="features">
+    <h2>Our Features</h2>
+    <div class="feature-container">
+        <div class="feature">
+            <h3>📄 Resume Analysis</h3>
+            <p>Analyze your resume and identify important skills.</p>
+        </div>
+        <div class="feature">
+            <h3>🎯 Job Matching</h3>
+            <p>Compare your skills with job requirements.</p>
+        </div>
+        <div class="feature">
+            <h3>📊 Match Score</h3>
+            <p>Get your resume match percentage.</p>
+        </div>
+    </div>
+</section>
+
+<section class="analyzer" id="analyzer">
+    <h2>AI Resume Analyzer</h2>
+    <p>Upload your resume and enter your target job role.</p>
+
+    <div class="upload-box">
+        <label>Upload Resume (PDF or TXT)</label>
+        <input type="file" id="resume" accept=".pdf,.txt">
+
+        <label>Target Job Role</label>
+        <input type="text" id="jobRole"
+        placeholder="Example: Web Developer">
+
+        <label>Job Description</label>
+        <textarea id="jobDescription"
+        placeholder="Enter required skills and job details..."></textarea>
+
+        <button onclick="analyzeResume()">Analyze Now</button>
+    </div>
+
+    <div id="result" class="result"></div>
+</section>
+
+<footer>
+    <p>© 2026 ResumeAI | AI Resume Analyzer & Job Matcher</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
