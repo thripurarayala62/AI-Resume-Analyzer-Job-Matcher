@@ -1,0 +1,177 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f5f6ff;
+    color: #222;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    background: white;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+    color: #5138d8;
+}
+
+.logo span {
+    color: #111;
+}
+
+nav a {
+    text-decoration: none;
+    color: #333;
+    margin-left: 25px;
+}
+
+.hero {
+    min-height: 400px;
+    display: flex;
+    align-items: center;
+    padding: 60px 10%;
+    background: linear-gradient(120deg, #21145c, #6551dc);
+    color: white;
+}
+
+.hero-content {
+    max-width: 650px;
+}
+
+.hero h1 {
+    font-size: 45px;
+    margin-bottom: 20px;
+}
+
+.hero h1 span {
+    color: #ffd76a;
+}
+
+.hero p {
+    font-size: 17px;
+    line-height: 1.7;
+    margin-bottom: 30px;
+}
+
+.btn, button {
+    background: #ffca55;
+    color: #222;
+    border: none;
+    padding: 13px 25px;
+    border-radius: 7px;
+    font-weight: bold;
+    cursor: pointer;
+    text-decoration: none;
+}
+
+.features, .analyzer {
+    padding: 60px 8%;
+    text-align: center;
+}
+
+.features h2, .analyzer h2 {
+    font-size: 30px;
+    margin-bottom: 30px;
+    color: #352477;
+}
+
+.feature-container {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.feature {
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    width: 260px;
+    box-shadow: 0 4px 15px #ddd;
+}
+
+.feature p {
+    margin-top: 15px;
+    line-height: 1.5;
+}
+
+.analyzer {
+    background: #eae8ff;
+}
+
+.upload-box {
+    background: white;
+    max-width: 550px;
+    margin: auto;
+    padding: 30px;
+    border-radius: 12px;
+    text-align: left;
+    box-shadow: 0 5px 20px #d5d1ed;
+}
+
+.upload-box label {
+    display: block;
+    margin: 18px 0 8px;
+    font-weight: bold;
+}
+
+.upload-box input, textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+
+textarea {
+    height: 120px;
+    resize: vertical;
+}
+
+.upload-box button {
+    width: 100%;
+    margin-top: 20px;
+    background: #5138d8;
+    color: white;
+}
+
+.result {
+    max-width: 550px;
+    margin: 25px auto;
+    padding: 20px;
+    background: white;
+    border-radius: 10px;
+    display: none;
+    text-align: left;
+}
+
+footer {
+    text-align: center;
+    padding: 22px;
+    background: #21145c;
+    color: white;
+}
+
+@media(max-width: 600px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav a {
+        margin: 8px;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+}
